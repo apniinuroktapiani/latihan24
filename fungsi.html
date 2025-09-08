@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fungsi Javascript</title>
+</head>
+<body>
+    <h1>Fungsi Javascript</h1>
+    
+  <script>
+      function tampilkanPesan(nama) {
+        // badan fungsi
+        alert('halo, selamat datang ' + nama)
+      } 
+      
+      function hitungLuasKotak(panjang, lebar) {
+        let luas = panjang * lebar
+        alert('Luas kotak ' + panjang + 'x' + lebar + '=' + luas)
+          return luas
+      }
+      
+      function hitungLuasSegitiga(alas, tinggi) {
+        let luas = 0.5 * alas * tinggi
+        return luas
+      }
+      /*
+      let al = prompt('masukkan alas segitiga')
+      let ti = prompt('masukkan tinggi segitiga')
+      let luasSegitiga = hitungLuasSegitiga(al, ti)
+      alert('Luas segitiga adalah' + luasSegitiga)
+      */
+      /*
+      let panjang = prompt("masukkan panjang:");
+      let lebar = prompt("masukkan lebar:");
+      hitungLuasKotak(panjang, lebar)
+      */
+     // let input = prompt('Masukkan namamu')
+     // tampilkanPesan(input) 
+      //tampilkanPesan('Amir')
+  </script>   
+  
+</body>
+
+</html>
